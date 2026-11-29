@@ -10,6 +10,7 @@ Exercícios, implementações e materiais da disciplina **Estruturas de Dados e 
 |---|---|
 | [`TP1_Teste_de_Performance.ipynb`](TP1_Teste_de_Performance.ipynb) | Teste de Performance 1: heap binária máxima implementada do zero, com análise teórica e empírica. |
 | [`TP2_Teste_de_Performance.ipynb`](TP2_Teste_de_Performance.ipynb) | Teste de Performance 2: Trie (autocomplete e autocorrect) e grafos (lista e matriz de adjacência), integrados e exportados em Mermaid. |
+| [`TP3_Teste_de_Performance.ipynb`](TP3_Teste_de_Performance.ipynb) | Teste de Performance 3: busca em grafos (DFS e BFS), componentes conexas, menor caminho e Dijkstra aplicado a uma rede logística portuária. |
 
 ## Conteúdo de cada notebook
 
@@ -40,6 +41,20 @@ Exercícios, implementações e materiais da disciplina **Estruturas de Dados e 
 10. **Exportação Mermaid:** `to_mermaid` sem duplicação de arestas.
 11. **Integração:** Trie como índice de vértices (`find_vertices_by_prefix`).
 12. **Decisões de Projeto e Complexidade:** tabelas em Big O, escolha de representação e decisões justificadas.
+
+### TP3: Busca em grafos e Dijkstra
+1. **Formação de times:** componentes conexas com BFS, em `O(N + M)`.
+2. **Passeios em túneis:** rótulo de componente para verificar cada par em `O(1)`, comparado com uma BFS por par.
+3. **Conectividade dinâmica:** pontes e consultas na ordem dada, com BFS por consulta e union-find como conferência.
+4. **DFS:** ordem de visita no grafo de produtos, com vizinhos em ordem lexicográfica e registro do backtracking.
+5. **BFS:** ordem de visita por camadas e comparação com a DFS.
+6. **Menor caminho:** BFS em rede social, reconstrução do caminho e prova de que ele é mínimo.
+7. **Grafo direcionado:** DFS e BFS em um grafo de dependências e efeito da direção das arestas.
+8. **Grafo ponderado:** classe `WeightedGraph` e BFS ignorando pesos na rede do porto.
+9. **Dijkstra:** menores custos com heap, predecessores e registro de cada decisão.
+10. **Rota ótima:** reconstrução por navegação reversa dos predecessores.
+11. **Impacto dos pesos:** caminho da BFS (custo 15) vs caminho do Dijkstra (custo 12).
+12. **Análise:** DFS, BFS e Dijkstra na mesma rede, papel e limitações de cada um e medição de tempo.
 
 ## Observações
 
