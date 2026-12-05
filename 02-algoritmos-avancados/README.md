@@ -11,6 +11,7 @@ Exercícios, implementações e materiais da disciplina **Estruturas de Dados e 
 | [`TP1_Teste_de_Performance.ipynb`](TP1_Teste_de_Performance.ipynb) | Teste de Performance 1: heap binária máxima implementada do zero, com análise teórica e empírica. |
 | [`TP2_Teste_de_Performance.ipynb`](TP2_Teste_de_Performance.ipynb) | Teste de Performance 2: Trie (autocomplete e autocorrect) e grafos (lista e matriz de adjacência), integrados e exportados em Mermaid. |
 | [`TP3_Teste_de_Performance.ipynb`](TP3_Teste_de_Performance.ipynb) | Teste de Performance 3: busca em grafos (DFS e BFS), componentes conexas, menor caminho e Dijkstra aplicado a uma rede logística portuária. |
+| [`AT_Assessment.ipynb`](AT_Assessment.ipynb) | Assessment: heap binária, Trie (autocomplete e autocorrect), BFS/DFS, Floyd-Warshall, Dijkstra, Prim e um exercício integrador de rotas de entrega com janelas de tempo. |
 
 ## Conteúdo de cada notebook
 
@@ -55,6 +56,20 @@ Exercícios, implementações e materiais da disciplina **Estruturas de Dados e 
 10. **Rota ótima:** reconstrução por navegação reversa dos predecessores.
 11. **Impacto dos pesos:** caminho da BFS (custo 15) vs caminho do Dijkstra (custo 12).
 12. **Análise:** DFS, BFS e Dijkstra na mesma rede, papel e limitações de cada um e medição de tempo.
+
+### Assessment: heaps, Tries e grafos
+1. **Heap binária e Top-K:** `BinaryHeap` do zero (sem `heapq`), instrumentada, e Top-K em fluxo com min-heap de tamanho k.
+2. **Validação e build-heap:** `is_valid_heap` e `build_heap` bottom-up, comparado com a inserção incremental.
+3. **Deleção arbitrária:** `contains` e `delete` com regra para duplicatas e índice auxiliar valor → posições.
+4. **Trie:** `insert`, `contains` e `list_words` em ordem lexicográfica, com poda por parâmetro.
+5. **Autocomplete:** limite k com parada antecipada e priorização por frequência usando heap.
+6. **Autocorrect:** maior prefixo compartilhado e até 1 substituição, com poda e desempate determinístico.
+7. **Menor caminho com BFS:** reconstrução, ausência de caminho e heurística com vértices obrigatórios.
+8. **DFS e BFS como geradores:** `(vertex, path)` e troca de lista por set com cache ordenado.
+9. **Rede portuária:** Floyd-Warshall validado com Dijkstra e componentes conexas com threshold.
+10. **Dijkstra:** `WeightedGraph`, `shortest_path_cost` e seleção linear vs heap.
+11. **Prim:** árvore geradora mínima com desempate por `(peso, u, v)` e prova de conectividade.
+12. **Integrador:** rota de entregas no Rio de Janeiro com janelas de tempo, heurística gulosa com heap e comparação com a força bruta.
 
 ## Observações
 

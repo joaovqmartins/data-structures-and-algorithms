@@ -9,7 +9,7 @@ Todo o código é escrito em **Python 3** e organizado em notebooks Jupyter (`.i
 | # | Disciplina | Pasta | Atividades |
 |---|---|---|---|
 | 1 | Velocidade e Qualidade com Estruturas de Dados e Algoritmos | [`01-velocidade-e-qualidade`](01-velocidade-e-qualidade) | TP1, TP2, TP3 e Assessment |
-| 2 | Estruturas de Dados e Algoritmos Avançados | [`02-algoritmos-avancados`](02-algoritmos-avancados) | TP1, TP2 e TP3 |
+| 2 | Estruturas de Dados e Algoritmos Avançados | [`02-algoritmos-avancados`](02-algoritmos-avancados) | TP1, TP2, TP3 e Assessment |
 
 Cada pasta tem o seu próprio `README.md`, com a descrição de cada notebook.
 
@@ -28,7 +28,8 @@ data-structures-and-algorithms/
     ├── README.md
     ├── TP1_Teste_de_Performance.ipynb
     ├── TP2_Teste_de_Performance.ipynb
-    └── TP3_Teste_de_Performance.ipynb
+    ├── TP3_Teste_de_Performance.ipynb
+    └── AT_Assessment.ipynb
 ```
 
 ## Principais conceitos abordados
@@ -42,6 +43,7 @@ data-structures-and-algorithms/
 - Tries (árvores de prefixos): autocomplete e autocorrect
 - Grafos: lista e matriz de adjacência
 - Busca em grafos (DFS e BFS), componentes conexas e caminhos mínimos com Dijkstra
+- Floyd-Warshall, árvore geradora mínima (Prim) e heurísticas gulosas para roteamento com janelas de tempo
 - Algoritmos de ordenação e seleção (Bubble, Selection, Insertion, QuickSort e QuickSelect)
 
 ## Como executar
