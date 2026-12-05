@@ -74,3 +74,5 @@ Exercícios, implementações e materiais da disciplina **Estruturas de Dados e 
 ## Observações
 
 - A biblioteca `pandas` é usada para exibir as tabelas de resultados do exercício 11 do TP1.
+- O TP3 usa `heapq` como fila de prioridade do Dijkstra. O Assessment não usa `heapq` nem bibliotecas de grafos: a `BinaryHeap` do exercício 1 é reaproveitada no Top-K, no autocomplete, no Dijkstra, no Prim e na rota de entregas.
+- Os tempos medidos em milissegundos mudam a cada execução e de máquina para máquina; as contagens de operações não mudam.
